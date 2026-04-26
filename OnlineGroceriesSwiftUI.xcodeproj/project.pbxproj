@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FA3FB93F2F9DC87C00267993 /* CountryPicker in Frameworks */ = {isa = PBXBuildFile; productRef = FA3FB93E2F9DC87C00267993 /* CountryPicker */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		FAD3D1812F98B4EC005BED5E /* OnlineGroceriesSwiftUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OnlineGroceriesSwiftUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FA3FB93F2F9DC87C00267993 /* CountryPicker in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = OnlineGroceriesSwiftUI;
 			packageProductDependencies = (
+				FA3FB93E2F9DC87C00267993 /* CountryPicker */,
 			);
 			productName = OnlineGroceriesSwiftUI;
 			productReference = FAD3D1812F98B4EC005BED5E /* OnlineGroceriesSwiftUI.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = FAD3D1782F98B4EC005BED5E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FA3FB93D2F9DC87B00267993 /* XCRemoteSwiftPackageReference "CountryPicker" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = FAD3D1822F98B4EC005BED5E /* Products */;
 			projectDirPath = "";
@@ -361,6 +370,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FA3FB93D2F9DC87B00267993 /* XCRemoteSwiftPackageReference "CountryPicker" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mobven/CountryPicker.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FA3FB93E2F9DC87C00267993 /* CountryPicker */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA3FB93D2F9DC87B00267993 /* XCRemoteSwiftPackageReference "CountryPicker" */;
+			productName = CountryPicker;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = FAD3D1792F98B4EC005BED5E /* Project object */;
 }

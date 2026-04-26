@@ -11,7 +11,9 @@ import SwiftUI
 struct OnlineGroceriesSwiftUIApp: App {
     var body: some Scene {
         WindowGroup {
-            WelcomeView()
+            NavigationView {
+                WelcomeView()
+            }
         }
     }
 }
