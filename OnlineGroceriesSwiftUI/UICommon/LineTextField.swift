@@ -20,7 +20,6 @@ struct LineTextField: View {
                 .foregroundColor(.textTitle)
                 .frame(minWidth: 0, maxWidth: .infinity, alignment: .leading)
             
-           
             TextField(placholder, text: $txt)
                 .keyboardType(keyboardType)
                 .autocapitalization(.none)
@@ -51,14 +50,13 @@ struct LineSecureField: View {
                 TextField(placholder, text: $txt)
                     .disableAutocorrection(true)
                     .autocapitalization(.none)
-                    .modifier( ShowButton(isShow: $isShowPassword))
-                    
+                    .modifier(ShowButton(isShow: $isShowPassword))
                     .frame(height:40)
             }else{
                 SecureField(placholder, text: $txt)
                     .autocapitalization(.none)
-                     .modifier( ShowButton(isShow: $isShowPassword))
-                     .frame(height:40)
+                    .modifier(ShowButton(isShow: $isShowPassword))
+                    .frame(height:40)
                 
             }
             Divider()
